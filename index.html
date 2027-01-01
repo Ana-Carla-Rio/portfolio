@@ -1,11 +1,11 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Portfólio de Ana Carla Rio Gaia: Gestão de TI, processos e prototipação com apoio de IA.">
-<title>Ana Carla Rio Gaia | Tecnologia & IA</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio profissional de Ana Carla Rio Gaia. Administração, Tecnologia da Informação e Inteligência Artificial.">
+<title>Ana Carla Rio Gaia | Portfólio</title>
 
 <style>
 :root {
@@ -14,24 +14,17 @@
   --ink: #f7f0fa;
   --muted: #c0b5ca;
   --line: #40304f;
-
-  /* Paleta da bandeira bissexual */
   --pink: #D60270;
   --purple: #9B4F96;
   --blue: #0038A8;
-
   --pink-light: #ff75b8;
   --purple-light: #c18ac0;
   --blue-light: #83aaff;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -45,16 +38,12 @@ a {
   text-decoration: none;
 }
 
-a:hover {
-  color: var(--pink-light);
-}
+a:hover { color: var(--pink-light); }
 
 .wrap {
   width: min(1080px, calc(100% - 36px));
   margin: auto;
 }
-
-/* CABEÇALHO */
 
 header {
   padding: 72px 0 55px;
@@ -69,23 +58,15 @@ header {
 
 header::after {
   content: "";
-  display: block;
-  height: 4px;
   position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
-  background: linear-gradient(
-    90deg,
-    var(--pink),
-    var(--purple),
-    var(--blue)
-  );
+  height: 4px;
+  background: linear-gradient(90deg, var(--pink), var(--purple), var(--blue));
 }
 
-.eyebrow,
-.num,
-.label {
+.eyebrow, .num, .label {
   color: var(--pink-light);
   font-size: 12px;
   font-weight: 800;
@@ -106,8 +87,7 @@ header p {
   font-size: 18px;
 }
 
-.tags,
-.actions {
+.tags, .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -145,12 +125,6 @@ header p {
   color: white;
 }
 
-.btn.alt:hover {
-  background: rgba(0,56,168,.25);
-}
-
-/* NAVEGAÇÃO */
-
 nav {
   position: sticky;
   top: 0;
@@ -174,12 +148,6 @@ nav a {
   font-weight: 800;
 }
 
-nav a:hover {
-  color: var(--pink-light);
-}
-
-/* SEÇÕES */
-
 section {
   padding: 52px 0;
   border-bottom: 1px solid var(--line);
@@ -197,8 +165,6 @@ h2 {
   margin: 0 0 22px;
 }
 
-/* CARDS */
-
 .grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -211,7 +177,7 @@ h2 {
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px;
-  transition: border-color .2s ease, transform .2s ease;
+  transition: .2s ease;
 }
 
 .card:hover {
@@ -219,27 +185,14 @@ h2 {
   transform: translateY(-3px);
 }
 
-.half {
-  grid-column: span 6;
-}
+.half { grid-column: span 6; }
+.wide { grid-column: span 8; }
 
-.wide {
-  grid-column: span 8;
-}
+.card h3 { color: #fff4fc; margin: 7px 0; }
 
-.card h3 {
-  margin: 7px 0;
-  color: #fff4fc;
-}
+.card p, .card li { color: var(--muted); }
 
-.card p,
-.card li {
-  color: var(--muted);
-}
-
-.card ul {
-  padding-left: 19px;
-}
+.card ul { padding-left: 19px; }
 
 .status {
   display: inline-block;
@@ -261,8 +214,6 @@ h2 {
   color: var(--muted);
 }
 
-/* DEMONSTRAÇÃO */
-
 .panel {
   background: #12172a;
   border: 1px solid var(--purple);
@@ -277,9 +228,7 @@ h2 {
   color: var(--purple-light);
 }
 
-input,
-select,
-textarea {
+input, select, textarea {
   width: 100%;
   padding: 11px;
   background: #0b1020;
@@ -289,16 +238,7 @@ textarea {
   font: inherit;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-  outline: 2px solid var(--purple);
-  border-color: var(--pink);
-}
-
-textarea {
-  min-height: 100px;
-}
+textarea { min-height: 100px; }
 
 button {
   background: linear-gradient(110deg, var(--pink), var(--purple));
@@ -311,10 +251,6 @@ button {
   margin-top: 12px;
 }
 
-button:hover {
-  filter: brightness(1.15);
-}
-
 .output {
   display: none;
   background: #1b1b36;
@@ -324,12 +260,7 @@ button:hover {
   margin-top: 15px;
 }
 
-.output h3,
-.output h4 {
-  color: var(--pink-light);
-}
-
-/* MÉTODO */
+.output h3, .output h4 { color: var(--pink-light); }
 
 .steps {
   display: grid;
@@ -342,28 +273,15 @@ button:hover {
   padding-top: 10px;
 }
 
-.step:nth-child(1) {
-  border-color: var(--pink);
-}
-
-.step:nth-child(2) {
-  border-color: var(--purple);
-}
-
-.step:nth-child(3) {
-  border-color: var(--blue-light);
-}
-
-.step:nth-child(4) {
-  border-color: var(--pink-light);
-}
+.step:nth-child(1) { border-color: var(--pink); }
+.step:nth-child(2) { border-color: var(--purple); }
+.step:nth-child(3) { border-color: var(--blue-light); }
+.step:nth-child(4) { border-color: var(--pink-light); }
 
 .step p {
   font-size: 13px;
   color: var(--muted);
 }
-
-/* RODAPÉ */
 
 footer {
   padding: 28px 0;
@@ -372,19 +290,9 @@ footer {
 }
 
 @media(max-width:700px) {
-  .card,
-  .half,
-  .wide {
-    grid-column: span 12;
-  }
-
-  .steps {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  header {
-    padding-top: 50px;
-  }
+  .card, .half, .wide { grid-column: span 12; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  header { padding-top: 50px; }
 }
 </style>
 </head>
@@ -393,308 +301,286 @@ footer {
 
 <header>
 <div class="wrap">
+  <div class="eyebrow">Portfólio profissional · Tecnologia & Inteligência Artificial</div>
 
-<div class="eyebrow">
-Portfólio profissional · Tecnologia & Inteligência Artificial
-</div>
+  <h1>
+    Ana Carla<br>
+    Rio Gaia<span style="color:var(--pink-light)">.</span>
+  </h1>
 
-<h1>
-Ana Carla<br>
-Rio Gaia<span style="color:var(--pink-light)">.</span>
-</h1>
+  <p>
+    Estudante de Gestão da Tecnologia da Informação e profissional com experiência administrativa.
+    Exploro como tecnologia e IA podem ajudar organizações a organizar processos,
+    analisar problemas e construir soluções digitais.
+  </p>
 
-<p>
-Estudante de Gestão da Tecnologia da Informação e profissional com experiência administrativa. Exploro como tecnologia e IA podem ajudar organizações a organizar processos, analisar problemas e construir soluções digitais.
-</p>
+  <div class="actions">
+    <a class="btn" href="#projetos">Explorar projetos ↓</a>
+    <a class="btn alt" href="https://github.com/Ana-Carla-Rio" target="_blank" rel="noopener">Meu GitHub ↗</a>
+  </div>
 
-<div class="actions">
-<a class="btn" href="#projetos">Explorar projetos ↓</a>
-<a class="btn alt" href="https://github.com/Ana-Carla-Rio" target="_blank" rel="noopener">Meu GitHub ↗</a>
-</div>
-
-<div class="tags">
-<span class="tag">AI Builder · Negócios</span>
-<span class="tag">Gestão de TI</span>
-<span class="tag">Processos</span>
-<span class="tag">Prototipação</span>
-</div>
-
+  <div class="tags">
+    <span class="tag">AI Builder · Negócios</span>
+    <span class="tag">Gestão de TI</span>
+    <span class="tag">Processos</span>
+    <span class="tag">Prototipação</span>
+  </div>
 </div>
 </header>
 
 <nav>
 <div class="wrap">
-<a href="#sobre">SOBRE</a>
-<a href="#competencias">COMPETÊNCIAS</a>
-<a href="#projetos">PROJETOS</a>
-<a href="#demo">PROCESSIA DEMO</a>
-<a href="#metodo">MÉTODO</a>
-<a href="#contato">CONTATO</a>
+  <a href="#sobre">SOBRE</a>
+  <a href="#competencias">COMPETÊNCIAS</a>
+  <a href="#projetos">PROJETOS</a>
+  <a href="#demo">PROCESSIA DEMO</a>
+  <a href="#metodo">MÉTODO</a>
+  <a href="#contato">CONTATO</a>
 </div>
 </nav>
 
 <main class="wrap">
 
 <section id="sobre">
-<div class="num">01 / PERFIL</div>
-<h2>Tecnologia com visão de processos.</h2>
+  <div class="num">01 / PERFIL</div>
+  <h2>Tecnologia com visão de processos.</h2>
+  <p class="intro">
+    Minha trajetória combina experiência prática em rotinas administrativas com formação em Tecnologia da Informação.
+    Tenho interesse em aproximar necessidades reais do dia a dia das organizações de soluções digitais simples,
+    úteis e bem estruturadas.
+  </p>
 
-<p class="intro">
-Minha trajetória combina experiência prática em rotinas administrativas com formação em Tecnologia da Informação. Tenho interesse em aproximar necessidades reais do dia a dia das organizações de soluções digitais simples, úteis e bem estruturadas.
-</p>
+  <div class="grid">
+    <article class="card">
+      <div class="label">Experiência</div>
+      <h3>Rotinas administrativas</h3>
+      <p>Agendas, documentos, pagamentos, notas fiscais, planilhas, atendimento e suporte operacional.</p>
+    </article>
 
-<div class="grid">
+    <article class="card">
+      <div class="label">Formação</div>
+      <h3>Gestão de TI</h3>
+      <p>Tecnologia em Gestão da Tecnologia da Informação — Senac São Paulo, em andamento.</p>
+    </article>
 
-<article class="card">
-<div class="label">Experiência</div>
-<h3>Rotinas administrativas</h3>
-<p>Agendas, documentos, pagamentos, notas fiscais, planilhas, atendimento e suporte operacional.</p>
-</article>
-
-<article class="card">
-<div class="label">Formação</div>
-<h3>Gestão de TI</h3>
-<p>Tecnologia em Gestão da Tecnologia da Informação — Senac São Paulo, em andamento.</p>
-</article>
-
-<article class="card">
-<div class="label">Interesse</div>
-<h3>IA aplicada a negócios</h3>
-<p>Uso de ferramentas de IA para estudar, estruturar ideias, apoiar análises e prototipar soluções.</p>
-</article>
-
-</div>
+    <article class="card">
+      <div class="label">Interesse</div>
+      <h3>IA aplicada a negócios</h3>
+      <p>Uso de ferramentas de IA para estudar, estruturar ideias, apoiar análises e prototipar soluções.</p>
+    </article>
+  </div>
 </section>
 
 <section id="competencias">
-<div class="num">02 / COMPETÊNCIAS</div>
-<h2>O que levo para os projetos</h2>
+  <div class="num">02 / COMPETÊNCIAS</div>
+  <h2>O que levo para os projetos</h2>
+  <p class="intro">
+    Competências desenvolvidas na experiência administrativa, na formação em TI e na experimentação com ferramentas digitais.
+  </p>
 
-<p class="intro">
-Competências desenvolvidas na experiência administrativa, na formação em TI e na experimentação com ferramentas digitais.
-</p>
+  <div class="grid">
+    <article class="card half">
+      <h3>Negócios e processos</h3>
+      <ul>
+        <li>Organização e documentação de processos</li>
+        <li>Identificação de dificuldades operacionais</li>
+        <li>Estruturação de informações e requisitos</li>
+        <li>Visão de atendimento e experiência do usuário</li>
+      </ul>
+    </article>
 
-<div class="grid">
-
-<article class="card half">
-<h3>Negócios e processos</h3>
-<ul>
-<li>Organização e documentação de processos</li>
-<li>Identificação de dificuldades operacionais</li>
-<li>Estruturação de informações e requisitos</li>
-<li>Visão de atendimento e experiência do usuário</li>
-</ul>
-</article>
-
-<article class="card half">
-<h3>Tecnologia e IA</h3>
-<ul>
-<li>Uso de ChatGPT para estudos, ideação e apoio à prototipação</li>
-<li>Criação de protótipos HTML, CSS e JavaScript com apoio de IA</li>
-<li>Exploração de soluções digitais e fluxos de trabalho</li>
-<li>Interesse em integração de APIs e aplicações de IA</li>
-</ul>
-</article>
-
-</div>
+    <article class="card half">
+      <h3>Tecnologia e IA</h3>
+      <ul>
+        <li>Uso de ChatGPT para estudos, ideação e apoio à prototipação</li>
+        <li>Criação de protótipos HTML, CSS e JavaScript com apoio de IA</li>
+        <li>Exploração de soluções digitais e fluxos de trabalho</li>
+        <li>Interesse em integração de APIs e aplicações de IA</li>
+      </ul>
+    </article>
+  </div>
 </section>
 
 <section id="projetos">
-<div class="num">03 / PROJETOS</div>
-<h2>Projetos e experimentos</h2>
+  <div class="num">03 / PROJETOS</div>
+  <h2>Projetos e experimentos</h2>
+  <p class="intro">
+    Projetos acadêmicos e protótipos que demonstram minha forma de pensar problemas,
+    organizar soluções e aprender tecnologias.
+  </p>
 
-<p class="intro">
-Projetos acadêmicos e protótipos que demonstram minha forma de pensar problemas, organizar soluções e aprender tecnologias.
-</p>
+  <div class="grid">
 
-<div class="grid">
+    <article class="card wide">
+      <span class="status demo">Protótipo demonstrativo</span>
+      <h3>ProcessIA — Assistente para Gestão de Processos</h3>
+      <p>
+        Proposta de ferramenta para organizar problemas administrativos e estruturar hipóteses,
+        pontos de atenção, recomendações iniciais e perguntas de validação.
+      </p>
+      <ul>
+        <li>Entrada: processo, área e descrição do problema.</li>
+        <li>Saída: pontos para investigar, ações sugeridas e perguntas.</li>
+        <li>Próxima evolução: integração com modelo de linguagem via API.</li>
+      </ul>
+      <a href="#demo">Experimentar demonstração ↓</a>
+    </article>
 
-<article class="card wide">
-<span class="status demo">Protótipo demonstrativo</span>
-<h3>ProcessIA — Assistente para Gestão de Processos</h3>
+    <article class="card">
+      <span class="status">Projeto acadêmico</span>
+      <h3>EcoRota</h3>
+      <p>
+        Concepção de aplicativo para mapear parques, ciclovias e espaços ao ar livre,
+        com foco em mobilidade sustentável.
+      </p>
+      <p class="small">Proposta de valor, funcionalidades e planejamento tecnológico.</p>
+    </article>
 
-<p>
-Proposta de ferramenta para organizar problemas administrativos e estruturar hipóteses, pontos de atenção, recomendações iniciais e perguntas de validação.
-</p>
+    <article class="card half">
+      <span class="status">Protótipo / estudo</span>
+      <h3>Monitoramento de Processos</h3>
+      <p>
+        Interface para registrar processos, classificar tipo, identificar setor responsável
+        e apoiar o acompanhamento de informações.
+      </p>
+    </article>
 
-<ul>
-<li>Entrada: processo, área e descrição do problema.</li>
-<li>Saída: pontos para investigar, ações sugeridas e perguntas.</li>
-<li>Próxima evolução: integração com modelo de linguagem via API.</li>
-</ul>
+    <article class="card half">
+      <span class="status">Em evolução</span>
+      <h3>Experimentos futuros com IA</h3>
+      <p>
+        Integração de LLMs por API, prompts estruturados, avaliação de respostas
+        e boas práticas de proteção de dados.
+      </p>
+    </article>
 
-<a href="#demo">Experimentar demonstração ↓</a>
-</article>
+    <article class="card half">
+      <span class="status">Projeto pessoal · Em desenvolvimento</span>
+      <h3>Estudei Concurso</h3>
+      <p>
+        Plataforma web desenvolvida para organizar e facilitar a preparação
+        para concursos públicos. Reúne ferramentas de estudo em um único ambiente.
+      </p>
+      <ul>
+        <li>Banco de questões com filtros por banca e disciplina.</li>
+        <li>Simulados cronometrados e acompanhamento de resultados.</li>
+        <li>Cronograma semanal e organização de tarefas.</li>
+        <li>Flashcards e revisão de conteúdo.</li>
+        <li>Temporizador Pomodoro.</li>
+      </ul>
+      <p class="small">Tecnologias: HTML5, CSS3 e JavaScript.</p>
 
-<article class="card">
-<span class="status">Projeto acadêmico</span>
-<h3>EcoRota</h3>
-<p>
-Concepção de aplicativo para mapear parques, ciclovias e espaços ao ar livre, com foco em mobilidade sustentável.
-</p>
-<p class="small">
-Proposta de valor, funcionalidades e planejamento tecnológico.
-</p>
-</article>
+      <div class="actions">
+        <a class="btn" href="https://ana-carla-rio.github.io/Estudei-concursos/" target="_blank" rel="noopener noreferrer">Acessar projeto ↗</a>
+        <a class="btn alt" href="https://github.com/Ana-Carla-Rio/Estudei-concursos" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
+      </div>
+    </article>
 
-<article class="card half">
-<span class="status">Protótipo / estudo</span>
-<h3>Monitoramento de Processos</h3>
-<p>
-Interface para registrar processos, classificar tipo, identificar setor responsável e apoiar o acompanhamento de informações.
-</p>
-</article>
-
-<article class="card half">
-<span class="status">Em evolução</span>
-<h3>Experimentos futuros com IA</h3>
-<p>
-Integração de LLMs por API, prompts estruturados, avaliação de respostas e boas práticas de proteção de dados.
-</p>
-</article>
-
-<article class="card half">
-<span class="status">Projeto pessoal · Em desenvolvimento</span>
-<h3>Estudei Concurso</h3>
-
-<p>
-Plataforma web desenvolvida para organizar e facilitar a preparação para concursos públicos. Reúne ferramentas de estudo em um único ambiente.
-</p>
-
-<ul>
-<li>Banco de questões com filtros por banca e disciplina.</li>
-<li>Simulados cronometrados e acompanhamento de resultados.</li>
-<li>Cronograma semanal e organização de tarefas.</li>
-<li>Flashcards e revisão de conteúdo.</li>
-<li>Temporizador Pomodoro.</li>
-</ul>
-
-<p class="small">
-Tecnologias: HTML5, CSS3 e JavaScript.
-</p>
-
-<div class="actions">
-<a class="btn" href="https://ana-carla-rio.github.io/estudei-concurso/" target="_blank" rel="noopener noreferrer">Acessar projeto ↗</a>
-<a class="btn alt" href="https://github.com/Ana-Carla-Rio/estudei-concurso" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
-</div>
-</article>
-
-</div>
+  </div>
 </section>
 
 <section id="demo">
-<div class="num">04 / DEMONSTRAÇÃO INTERATIVA</div>
-<h2>Experimente o ProcessIA</h2>
+  <div class="num">04 / DEMONSTRAÇÃO INTERATIVA</div>
+  <h2>Experimente o ProcessIA</h2>
+  <p class="intro">
+    Descreva um problema de processo e veja uma estrutura inicial para orientar a investigação.
+    Esta demonstração usa regras locais, não um modelo generativo.
+  </p>
 
-<p class="intro">
-Descreva um problema de processo e veja uma estrutura inicial para orientar a investigação. Esta demonstração usa regras locais, não um modelo generativo.
-</p>
+  <div class="panel">
+    <label for="proc">Nome do processo</label>
+    <input id="proc" placeholder="Ex.: Solicitação e aprovação de compras">
 
-<div class="panel">
+    <label for="area">Área responsável</label>
+    <select id="area">
+      <option>Administrativo</option>
+      <option>Financeiro</option>
+      <option>Atendimento</option>
+      <option>Operações</option>
+      <option>Recursos Humanos</option>
+      <option>Outra área</option>
+    </select>
 
-<label for="proc">Nome do processo</label>
-<input id="proc" placeholder="Ex.: Solicitação e aprovação de compras">
+    <label for="issue">Descreva o problema observado</label>
+    <textarea id="issue" placeholder="Ex.: As solicitações chegam por e-mail e mensagens e algumas aprovações ficam esquecidas."></textarea>
 
-<label for="area">Área responsável</label>
-<select id="area">
-<option>Administrativo</option>
-<option>Financeiro</option>
-<option>Atendimento</option>
-<option>Operações</option>
-<option>Recursos Humanos</option>
-<option>Outra área</option>
-</select>
+    <button onclick="runDemo()">Gerar estrutura de análise</button>
+    <div class="output" id="out" aria-live="polite"></div>
 
-<label for="issue">Descreva o problema observado</label>
-<textarea id="issue" placeholder="Ex.: As solicitações chegam por e-mail e mensagens e algumas aprovações ficam esquecidas."></textarea>
-
-<button onclick="runDemo()">Gerar estrutura de análise</button>
-
-<div class="output" id="out" aria-live="polite"></div>
-
-<p class="small">
-Privacidade: a demonstração roda no navegador. O texto digitado não é enviado a um servidor. Não insira dados pessoais ou confidenciais.
-</p>
-
-</div>
+    <p class="small">
+      Privacidade: a demonstração roda no navegador. O texto digitado não é enviado a um servidor.
+      Não insira dados pessoais ou confidenciais.
+    </p>
+  </div>
 </section>
 
 <section id="metodo">
-<div class="num">05 / ABORDAGEM</div>
-<h2>Da necessidade à solução</h2>
+  <div class="num">05 / ABORDAGEM</div>
+  <h2>Da necessidade à solução</h2>
+  <p class="intro">
+    Entender antes de automatizar, validar antes de recomendar e documentar as limitações.
+  </p>
 
-<p class="intro">
-Entender antes de automatizar, validar antes de recomendar e documentar as limitações.
-</p>
+  <div class="steps">
+    <div class="step">
+      <b>01 · Entender</b>
+      <p>Identificar quem enfrenta o problema e quais impactos existem.</p>
+    </div>
+    <div class="step">
+      <b>02 · Estruturar</b>
+      <p>Organizar etapas, responsáveis, entradas e saídas.</p>
+    </div>
+    <div class="step">
+      <b>03 · Prototipar</b>
+      <p>Construir uma demonstração e testar cenários fictícios.</p>
+    </div>
+    <div class="step">
+      <b>04 · Validar</b>
+      <p>Revisar hipóteses com pessoas envolvidas antes de aplicar mudanças.</p>
+    </div>
+  </div>
 
-<div class="steps">
-
-<div class="step">
-<b>01 · Entender</b>
-<p>Identificar quem enfrenta o problema e quais impactos existem.</p>
-</div>
-
-<div class="step">
-<b>02 · Estruturar</b>
-<p>Organizar etapas, responsáveis, entradas e saídas.</p>
-</div>
-
-<div class="step">
-<b>03 · Prototipar</b>
-<p>Construir uma demonstração e testar cenários fictícios.</p>
-</div>
-
-<div class="step">
-<b>04 · Validar</b>
-<p>Revisar hipóteses com pessoas envolvidas antes de aplicar mudanças.</p>
-</div>
-
-</div>
-
-<article class="card" style="margin-top:18px;grid-column:auto">
-<h3>Transparência e próximos passos</h3>
-<p>
-O ProcessIA ainda não está conectado a uma API de IA nem implantado em produção. As recomendações atuais são heurísticas demonstrativas e não substituem análise humana. Próximas etapas: integração segura com LLM, testes com cenários anonimizados e avaliação da qualidade das respostas.
-</p>
-</article>
-
+  <article class="card" style="margin-top:18px;grid-column:auto">
+    <h3>Transparência e próximos passos</h3>
+    <p>
+      O ProcessIA ainda não está conectado a uma API de IA nem implantado em produção.
+      As recomendações atuais são heurísticas demonstrativas e não substituem análise humana.
+      Próximas etapas: integração segura com LLM, testes com cenários anonimizados
+      e avaliação da qualidade das respostas.
+    </p>
+  </article>
 </section>
 
 <section id="contato">
-<div class="num">06 / CONTATO</div>
-<h2>Vamos conversar?</h2>
+  <div class="num">06 / CONTATO</div>
+  <h2>Vamos conversar?</h2>
+  <p class="intro">Ana Carla Rio Gaia · São Paulo – SP</p>
 
-<p class="intro">
-Ana Carla Rio Gaia · São Paulo – SP
-</p>
+  <div class="grid">
+    <article class="card half">
+      <h3>Contato</h3>
+      <p>
+        <a href="mailto:anacarlariog@gmail.com">anacarlariog@gmail.com</a><br>
+        (11) 94857-8182
+      </p>
+    </article>
 
-<div class="grid">
-
-<article class="card half">
-<h3>Contato</h3>
-<p>
-<a href="mailto:anacarlariog@gmail.com">anacarlariog@gmail.com</a><br>
-(11) 94857-8182
-</p>
-</article>
-
-<article class="card half">
-<h3>GitHub</h3>
-<p>Projetos, estudos e evolução técnica.</p>
-<a href="https://github.com/Ana-Carla-Rio" target="_blank" rel="noopener">
-github.com/Ana-Carla-Rio ↗
-</a>
-</article>
-
-</div>
+    <article class="card half">
+      <h3>GitHub</h3>
+      <p>Projetos, estudos e evolução técnica.</p>
+      <a href="https://github.com/Ana-Carla-Rio" target="_blank" rel="noopener">
+        github.com/Ana-Carla-Rio ↗
+      </a>
+    </article>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<div class="wrap">
-© 2026 Ana Carla Rio Gaia · Portfólio em desenvolvimento · Projetos e competências apresentados com transparência.
-</div>
+  <div class="wrap">
+    © 2026 Ana Carla Rio Gaia · Portfólio em desenvolvimento · Projetos e competências apresentados com transparência.
+  </div>
 </footer>
 
 <script>
@@ -709,10 +595,10 @@ function esc(s) {
 }
 
 function runDemo() {
-  let n = document.getElementById('proc').value.trim() || 'Processo informado';
-  let a = document.getElementById('area').value;
-  let i = document.getElementById('issue').value.trim();
-  let o = document.getElementById('out');
+  const n = document.getElementById('proc').value.trim() || 'Processo informado';
+  const a = document.getElementById('area').value;
+  const i = document.getElementById('issue').value.trim();
+  const o = document.getElementById('out');
 
   if (!i) {
     o.style.display = 'block';
@@ -720,7 +606,7 @@ function runDemo() {
     return;
   }
 
-  let t = i.toLowerCase();
+  const t = i.toLowerCase();
 
   let p = [
     'Pode faltar um padrão único para registrar solicitações.',
@@ -741,7 +627,6 @@ function runDemo() {
   }
 
   o.style.display = 'block';
-
   o.innerHTML = `
     <h3>Análise inicial · ${esc(n)}</h3>
     <p><b>Área:</b> ${esc(a)}</p>
@@ -766,7 +651,8 @@ function runDemo() {
     </ul>
 
     <p class="small">
-      <b>Nota:</b> saída gerada por regras simples no navegador, não por IA generativa. Valide as hipóteses com as pessoas envolvidas.
+      <b>Nota:</b> saída gerada por regras simples no navegador, não por IA generativa.
+      Valide as hipóteses com as pessoas envolvidas.
     </p>
   `;
 }
